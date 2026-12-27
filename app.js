@@ -58,8 +58,9 @@ function draw(container) {
   const kind = container.dataset.art;
   if (kind === 'orbit') {
     const upright = container.classList.contains('orbit') && h > w;
-    const tilt = upright ? 8 : Math.atan2(h*.24,w) * 180/Math.PI * 1.8;
-    const rx = w * (upright ? .478 : .484);
+    const mobileHero = upright && matchMedia('(max-width: 760px)').matches;
+    const tilt = mobileHero ? 17 : upright ? 8 : Math.atan2(h*.24,w) * 180/Math.PI * 1.8;
+    const rx = w * (mobileHero ? .44 : upright ? .478 : .484);
     const ry = h * (upright ? .482 : .426);
     const paths = [-tilt, tilt].map(a => trail(ellipsePath(w/2,h/2,rx,ry,a)));
     dot(paths[0],palette[0],.27,29); dot(paths[0],palette[0],.77,29);
