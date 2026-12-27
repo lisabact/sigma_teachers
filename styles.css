@@ -1,6 +1,6 @@
-@font-face{font-family:FreeSans;src:url("assets/free-sans.ttf") format("truetype");font-weight:400;font-display:swap}
-@font-face{font-family:Neutral;src:url("assets/neutral-face.otf") format("opentype");font-display:swap}
-@font-face{font-family:Cygre;src:url("assets/cygre.ttf") format("truetype");font-display:swap}
+@font-face{font-family:FreeSans;src:url("./free-sans.ttf") format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:Neutral;src:url("./neutral-face.otf") format("opentype");font-display:swap}
+@font-face{font-family:Cygre;src:url("./cygre.ttf") format("truetype");font-display:swap}
 :root{--paper:#f9f9f9;--ink:#111;--line:#bdbdbd;--orange:#ff8456;--lilac:#c8acf9;--blue:#acc9f3;--display:Neutral,Arial,sans-serif;color:var(--ink);background:var(--paper);font-family:Cygre,Arial,sans-serif;scroll-behavior:smooth;scroll-padding-top:6rem}
 *{box-sizing:border-box}body{margin:0;min-width:0}h1,h2,h3,p,blockquote{margin:0}h1,h2,.wordmark,.courses,.condition h3{font-family:var(--display);font-weight:400;letter-spacing:0;text-transform:uppercase}
 h1{font-size:clamp(2.25rem,3.86vw,5rem);line-height:1.02}
